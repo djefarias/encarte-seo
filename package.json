@@ -1,0 +1,8 @@
+{
+  "name": "encarte-seo-local",
+  "version": "1.0.0",
+  "scripts": {
+    "build": "echo 'static site no build needed'",
+    "vercel-build": "echo 'static site'"
+  }
+}
